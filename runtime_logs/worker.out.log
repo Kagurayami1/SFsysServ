@@ -1,0 +1,12 @@
+[worker] connecting to ws://154.21.88.68:9000/ws/worker
+[worker] connected
+[worker] received requestId=req_remote_text_1776082159
+[worker] finished requestId=req_remote_text_1776082159 ok=True
+[worker] connection error: received 1012 (service restart); then sent 1012 (service restart)
+[worker] reconnecting in 1.0s
+[worker] connecting to ws://154.21.88.68:9000/ws/worker
+[worker] connected
+[worker] connection error: received 1012 (service restart); then sent 1012 (service restart)
+[worker] reconnecting in 1.0s
+[worker] connecting to ws://154.21.88.68:9000/ws/worker
+[worker] connected

@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "C:\Users\kagur\Desktop\SFsysServ\service\worker\worker.py", line 178, in worker_loop
+    async for raw_message in ws:
+    ...<5 lines>...
+        await handle_task(message, ws, config)
+  File "C:\Users\kagur\Desktop\SFsysServ\.venv\Lib\site-packages\websockets\asyncio\connection.py", line 244, in __aiter__
+    yield await self.recv()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\kagur\Desktop\SFsysServ\.venv\Lib\site-packages\websockets\asyncio\connection.py", line 324, in recv
+    raise self.protocol.close_exc from self.recv_exc
+websockets.exceptions.ConnectionClosedError: received 1012 (service restart); then sent 1012 (service restart)
+Traceback (most recent call last):
+  File "C:\Users\kagur\Desktop\SFsysServ\service\worker\worker.py", line 178, in worker_loop
+    async for raw_message in ws:
+    ...<5 lines>...
+        await handle_task(message, ws, config)
+  File "C:\Users\kagur\Desktop\SFsysServ\.venv\Lib\site-packages\websockets\asyncio\connection.py", line 244, in __aiter__
+    yield await self.recv()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\kagur\Desktop\SFsysServ\.venv\Lib\site-packages\websockets\asyncio\connection.py", line 324, in recv
+    raise self.protocol.close_exc from self.recv_exc
+websockets.exceptions.ConnectionClosedError: received 1012 (service restart); then sent 1012 (service restart)
